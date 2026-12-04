@@ -1,0 +1,10 @@
+# AI集客部 ─ EC集客の相談室
+
+EC事業者の集客の悩み5つ（集客ができない／リピートが増えない／客単価が上がらない／初回購入につながらない／顧客分析ができない）に、無料の道具箱で答える相談室です。各ページに、利用者が自分のAIエージェントへ貼るための指示文・進め方の手順・確認リスト・簡易チェックがあります。運営はレイクラム合同会社。理念は「AIエージェントは、手段です。目的は、お客さんの幸せです。」
+
+- トップ: https://reiclam.com/ai-shuukyaku/
+- 集客ができない: https://reiclam.com/ai-shuukyaku/nayami/shukyaku.html
+- リピートが増えない: https://reiclam.com/ai-shuukyaku/nayami/repeat.html
+- 客単価が上がらない: https://reiclam.com/ai-shuukyaku/nayami/tanka.html
+- 初回購入につながらない: https://reiclam.com/ai-shuukyaku/nayami/shokai.html
+- 顧客分析ができない: https://reiclam.com/ai-shuukyaku/nayami/bunseki.html
